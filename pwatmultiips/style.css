@@ -1,0 +1,22 @@
+// === style.css ===
+body {
+  font-family: sans-serif;
+  text-align: center;
+  padding: 20px;
+  background: #111;
+  color: #fff;
+}
+
+input, textarea, button {
+  margin: 10px;
+  padding: 8px;
+  width: 80%;
+  max-width: 500px;
+}
+
+canvas {
+  margin-top: 20px;
+  max-width: 90vw;
+  height: auto;
+  border: 2px solid orange;
+}
